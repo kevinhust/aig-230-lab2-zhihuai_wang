@@ -1,3 +1,5 @@
-numpy
-pandas
 nltk
+spacy
+matplotlib
+tokenizers
+jupyter
